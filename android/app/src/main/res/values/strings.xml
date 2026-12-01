@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipBridge</string>
+    <string name="tile_send_label">PC send</string>
+    <string name="tile_receive_label">PC get</string>
+    <string name="action_send">send</string>
+    <string name="action_receive">receive</string>
+</resources>

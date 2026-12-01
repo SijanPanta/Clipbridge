@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipbridge-pc"
+version = "0.1.0"
+description = "PC companion for ClipBridge clipboard sync over a local network"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=42.0",
+    "pillow>=10.0",
+    "pyperclip>=1.9",
+    "pystray>=0.19",
+    "zeroconf>=0.132.0",
+]
+
+[project.scripts]
+clipbridge = "clipbridge.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["clipbridge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+disable_error_code = "import-untyped"

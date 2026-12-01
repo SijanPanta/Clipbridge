@@ -1,0 +1,5 @@
+cryptography>=42.0
+pillow>=10.0
+pyperclip>=1.9
+pystray>=0.19
+zeroconf>=0.132.0
